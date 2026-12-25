@@ -1,0 +1,121 @@
+record_date,location_type,location_name,category,quantity,unit,segregation_status,collected,collection_time,notes
+2026-12-07,Residential,Oakridge Block A,Wet,57.77,kg,Segregated,Yes,08:00,Synthetic demonstration record
+2026-12-07,Residential,Oakridge Block A,Dry,64280.0,g,Segregated,Yes,08:00,Synthetic demonstration record
+2026-12-07,Market,Station Bazaar,Wet,142.78,kg,Not Segregated,Yes,05:30,Synthetic demonstration record
+2026-12-07,Market,Station Bazaar,Dry,83.71,kg,Segregated,Yes,06:00,Synthetic demonstration record
+2026-12-07,Campus,North Engineering Quad,Dry,55480.0,g,Segregated,Yes,16:30,Synthetic demonstration record
+2026-12-07,Campus,North Engineering Quad,Recyclable,53.31,kg,Segregated,Yes,17:00,Synthetic demonstration record
+2026-12-07,Park,Botanical Promenade,Dry,50.64,lb,Segregated,No,,Synthetic demonstration record
+2026-12-07,Park,Botanical Promenade,Wet,15.76,kg,Not Segregated,Yes,10:30,Synthetic demonstration record
+2026-12-08,Residential,Riverbend Flats,Wet,0.034,tonne,Not Segregated,Yes,08:00,Synthetic demonstration record
+2026-12-08,Residential,Riverbend Flats,Recyclable,35.81,kg,Segregated,Yes,06:30,Synthetic demonstration record
+2026-12-08,Market,Harbor Fish & Produce,Wet,138.24,kg,Not Segregated,Yes,17:30,Synthetic demonstration record
+2026-12-08,Market,Harbor Fish & Produce,Recyclable,84.49,kg,Segregated,No,,Synthetic demonstration record
+2026-12-08,Campus,Main Library Hub,Dry,65920.0,g,Segregated,Yes,08:30,Synthetic demonstration record
+2026-12-08,Campus,Main Library Hub,Wet,84.84,kg,Segregated,Yes,17:00,Synthetic demonstration record
+2026-12-08,Park,Lakeside Park East,Dry,0.0303,tonne,Segregated,Yes,15:30,Synthetic demonstration record
+2026-12-08,Park,Lakeside Park East,Recyclable,25.04,kg,Not Segregated,Yes,10:30,Synthetic demonstration record
+2026-12-09,Residential,Maple Court,Wet,49.0,kg,Not Segregated,Yes,06:30,Synthetic demonstration record
+2026-12-09,Residential,Maple Court,Dry,99.32,lb,Segregated,Yes,08:00,Synthetic demonstration record
+2026-12-09,Market,Central Farmers Market,Wet,105.49,kg,Not Segregated,Yes,18:15,Synthetic demonstration record
+2026-12-09,Market,Central Farmers Market,Dry,260.1,lb,Not Segregated,Yes,06:00,Synthetic demonstration record
+2026-12-09,Campus,Student Dining Commons,Dry,80.36,kg,Segregated,Yes,16:30,Synthetic demonstration record
+2026-12-09,Campus,Student Dining Commons,Recyclable,186.29,lb,Segregated,Yes,16:30,Synthetic demonstration record
+2026-12-09,Park,Botanical Promenade,Dry,29.99,kg,Segregated,Yes,10:30,Synthetic demonstration record
+2026-12-09,Park,Botanical Promenade,Wet,36.42,kg,Not Segregated,No,,Synthetic demonstration record
+2026-12-10,Residential,Greenwood Heights,Wet,123.06,lb,Segregated,Yes,06:30,Synthetic demonstration record
+2026-12-10,Residential,Greenwood Heights,Recyclable,103.15,lb,Not Segregated,Yes,06:30,Synthetic demonstration record
+2026-12-10,Market,Station Bazaar,Wet,373.9,lb,Segregated,Yes,18:15,Synthetic demonstration record
+2026-12-10,Market,Station Bazaar,Recyclable,83140.0,g,Not Segregated,Yes,18:15,Synthetic demonstration record
+2026-12-10,Campus,North Engineering Quad,Dry,94.49,lb,Segregated,Yes,09:15,Synthetic demonstration record
+2026-12-10,Campus,North Engineering Quad,Wet,48.91,kg,Not Segregated,Yes,17:00,Synthetic demonstration record
+2026-12-10,Park,Lakeside Park East,Dry,0.0347,tonne,Not Segregated,Yes,09:00,Synthetic demonstration record
+2026-12-10,Park,Lakeside Park East,Recyclable,0.022,tonne,Not Segregated,Yes,15:30,Synthetic demonstration record
+2026-12-11,Residential,Oakridge Block A,Wet,107.7,lb,Segregated,Yes,07:30,Synthetic demonstration record
+2026-12-11,Residential,Oakridge Block A,Dry,0.0542,tonne,Segregated,Yes,07:30,Synthetic demonstration record
+2026-12-11,Market,Harbor Fish & Produce,Wet,0.1275,tonne,Not Segregated,Yes,05:30,Synthetic demonstration record
+2026-12-11,Market,Harbor Fish & Produce,Dry,80.03,kg,Segregated,Yes,06:00,Synthetic demonstration record
+2026-12-11,Campus,Main Library Hub,Dry,83.34,kg,Not Segregated,No,,Synthetic demonstration record
+2026-12-11,Campus,Main Library Hub,Recyclable,72350.0,g,Segregated,Yes,16:30,Synthetic demonstration record
+2026-12-11,Park,Botanical Promenade,Dry,30500.0,g,Segregated,Yes,09:00,Synthetic demonstration record
+2026-12-11,Park,Botanical Promenade,Wet,25.76,kg,Segregated,Yes,09:00,Synthetic demonstration record
+2026-12-12,Residential,Riverbend Flats,Wet,48.5,kg,Segregated,No,,Synthetic demonstration record
+2026-12-12,Residential,Riverbend Flats,Recyclable,32010.0,g,Segregated,Yes,07:30,Synthetic demonstration record
+2026-12-12,Market,Central Farmers Market,Wet,249.45,kg,Not Segregated,Yes,18:15,Synthetic demonstration record
+2026-12-12,Market,Central Farmers Market,Recyclable,178.81,kg,Segregated,Yes,06:00,Synthetic demonstration record
+2026-12-12,Campus,Student Dining Commons,Dry,0.0338,tonne,Segregated,Yes,09:15,Synthetic demonstration record
+2026-12-12,Campus,Student Dining Commons,Wet,0.0256,tonne,Segregated,Yes,09:15,Synthetic demonstration record
+2026-12-12,Park,Lakeside Park East,Dry,63.85,kg,Not Segregated,Yes,10:30,Synthetic demonstration record
+2026-12-12,Park,Lakeside Park East,Recyclable,56.85,kg,Segregated,Yes,09:00,Synthetic demonstration record
+2026-12-13,Residential,Maple Court,Wet,168.81,lb,Segregated,Yes,07:30,Synthetic demonstration record
+2026-12-13,Residential,Maple Court,Dry,0.0693,tonne,Segregated,Yes,07:30,Synthetic demonstration record
+2026-12-13,Market,Station Bazaar,Wet,425.03,lb,Segregated,Yes,05:30,Synthetic demonstration record
+2026-12-13,Market,Station Bazaar,Dry,0.0944,tonne,Segregated,Yes,18:15,Synthetic demonstration record
+2026-12-13,Campus,North Engineering Quad,Dry,57540.0,g,Not Segregated,Yes,08:30,Synthetic demonstration record
+2026-12-13,Campus,North Engineering Quad,Recyclable,111.11,lb,Segregated,No,,Synthetic demonstration record
+2026-12-13,Park,Botanical Promenade,Dry,60.73,kg,Segregated,Yes,15:30,Synthetic demonstration record
+2026-12-13,Park,Botanical Promenade,Wet,42130.0,g,Segregated,Yes,09:00,Synthetic demonstration record
+2026-12-14,Residential,Greenwood Heights,Wet,59.3,kg,Not Segregated,Yes,08:00,Synthetic demonstration record
+2026-12-14,Residential,Greenwood Heights,Recyclable,0.0379,tonne,Segregated,Yes,06:30,Synthetic demonstration record
+2026-12-14,Market,Harbor Fish & Produce,Wet,124020.0,g,Segregated,Yes,06:00,Synthetic demonstration record
+2026-12-14,Market,Harbor Fish & Produce,Recyclable,81790.0,g,Not Segregated,Yes,18:15,Synthetic demonstration record
+2026-12-14,Campus,Main Library Hub,Dry,51.29,kg,Segregated,Yes,16:30,Synthetic demonstration record
+2026-12-14,Campus,Main Library Hub,Wet,37820.0,g,Segregated,Yes,17:00,Synthetic demonstration record
+2026-12-14,Park,Lakeside Park East,Dry,0.0515,tonne,Segregated,Yes,15:30,Synthetic demonstration record
+2026-12-14,Park,Lakeside Park East,Recyclable,34.31,kg,Segregated,Yes,09:00,Synthetic demonstration record
+2026-12-15,Residential,Oakridge Block A,Wet,54.44,kg,Segregated,Yes,08:00,Synthetic demonstration record
+2026-12-15,Residential,Oakridge Block A,Dry,94.8,lb,Segregated,Yes,07:30,Synthetic demonstration record
+2026-12-15,Market,Central Farmers Market,Wet,197.91,kg,Segregated,Yes,05:30,Synthetic demonstration record
+2026-12-15,Market,Central Farmers Market,Dry,128.21,kg,Not Segregated,Yes,06:00,Synthetic demonstration record
+2026-12-15,Campus,Student Dining Commons,Dry,72.44,kg,Segregated,Yes,09:15,Synthetic demonstration record
+2026-12-15,Campus,Student Dining Commons,Recyclable,152.82,lb,Segregated,No,,Synthetic demonstration record
+2026-12-15,Park,Botanical Promenade,Dry,23.98,kg,Segregated,Yes,09:00,Synthetic demonstration record
+2026-12-15,Park,Botanical Promenade,Wet,31.2,kg,Segregated,Yes,15:30,Synthetic demonstration record
+2026-12-16,Residential,Riverbend Flats,Wet,82.19,kg,Not Segregated,Yes,08:00,Synthetic demonstration record
+2026-12-16,Residential,Riverbend Flats,Recyclable,45.53,kg,Segregated,Yes,07:30,Synthetic demonstration record
+2026-12-16,Market,Station Bazaar,Wet,78140.0,g,Segregated,Yes,18:15,Synthetic demonstration record
+2026-12-16,Market,Station Bazaar,Recyclable,106.44,kg,Not Segregated,Yes,06:00,Synthetic demonstration record
+2026-12-16,Campus,North Engineering Quad,Dry,69.67,kg,Segregated,Yes,16:30,Synthetic demonstration record
+2026-12-16,Campus,North Engineering Quad,Wet,85.14,kg,Not Segregated,Yes,17:00,Synthetic demonstration record
+2026-12-16,Park,Lakeside Park East,Dry,39.52,kg,Segregated,Yes,15:30,Synthetic demonstration record
+2026-12-16,Park,Lakeside Park East,Recyclable,23060.0,g,Not Segregated,No,,Synthetic demonstration record
+2026-12-17,Residential,Maple Court,Wet,60.54,kg,Not Segregated,Yes,08:00,Synthetic demonstration record
+2026-12-17,Residential,Maple Court,Dry,67.37,kg,Segregated,No,,Synthetic demonstration record
+2026-12-17,Market,Harbor Fish & Produce,Wet,98.05,kg,Not Segregated,Yes,17:30,Synthetic demonstration record
+2026-12-17,Market,Harbor Fish & Produce,Dry,0.08,tonne,Segregated,Yes,05:30,Synthetic demonstration record
+2026-12-17,Campus,Main Library Hub,Dry,266.14,lb,Segregated,Yes,08:30,Synthetic demonstration record
+2026-12-17,Campus,Main Library Hub,Recyclable,64.87,kg,Segregated,Yes,16:30,Synthetic demonstration record
+2026-12-17,Park,Botanical Promenade,Dry,29.78,kg,Not Segregated,No,,Synthetic demonstration record
+2026-12-17,Park,Botanical Promenade,Wet,18.04,kg,Segregated,Yes,09:00,Synthetic demonstration record
+2026-12-18,Residential,Greenwood Heights,Wet,71.97,kg,Segregated,Yes,07:00,Synthetic demonstration record
+2026-12-18,Residential,Greenwood Heights,Recyclable,48640.0,g,Segregated,Yes,06:30,Synthetic demonstration record
+2026-12-18,Market,Central Farmers Market,Wet,159.77,kg,Segregated,Yes,18:15,Synthetic demonstration record
+2026-12-18,Market,Central Farmers Market,Recyclable,94.58,kg,Segregated,Yes,06:00,Synthetic demonstration record
+2026-12-18,Campus,Student Dining Commons,Dry,43.38,kg,Segregated,Yes,17:00,Synthetic demonstration record
+2026-12-18,Campus,Student Dining Commons,Wet,44.33,kg,Segregated,Yes,09:15,Synthetic demonstration record
+2026-12-18,Park,Lakeside Park East,Dry,40.26,kg,Segregated,Yes,15:30,Synthetic demonstration record
+2026-12-18,Park,Lakeside Park East,Recyclable,25.0,kg,Segregated,Yes,09:00,Synthetic demonstration record
+2026-12-19,Residential,Oakridge Block A,Wet,148.77,lb,Segregated,Yes,06:30,Synthetic demonstration record
+2026-12-19,Residential,Oakridge Block A,Dry,121.19,lb,Segregated,No,,Synthetic demonstration record
+2026-12-19,Market,Station Bazaar,Wet,234.71,kg,Not Segregated,Yes,18:15,Synthetic demonstration record
+2026-12-19,Market,Station Bazaar,Dry,176.27,kg,Not Segregated,Yes,17:30,Synthetic demonstration record
+2026-12-19,Campus,North Engineering Quad,Dry,40.17,kg,Segregated,Yes,17:00,Synthetic demonstration record
+2026-12-19,Campus,North Engineering Quad,Recyclable,32.33,kg,Segregated,Yes,17:00,Synthetic demonstration record
+2026-12-19,Park,Botanical Promenade,Dry,89.88,lb,Segregated,Yes,15:30,Synthetic demonstration record
+2026-12-19,Park,Botanical Promenade,Wet,42870.0,g,Not Segregated,Yes,15:30,Synthetic demonstration record
+2026-12-20,Residential,Riverbend Flats,Wet,79.09,kg,Segregated,Yes,06:30,Synthetic demonstration record
+2026-12-20,Residential,Riverbend Flats,Recyclable,35.7,kg,Not Segregated,Yes,07:00,Synthetic demonstration record
+2026-12-20,Market,Harbor Fish & Produce,Wet,153.22,kg,Segregated,Yes,06:00,Synthetic demonstration record
+2026-12-20,Market,Harbor Fish & Produce,Recyclable,0.08,tonne,Segregated,Yes,05:30,Synthetic demonstration record
+2026-12-20,Campus,Main Library Hub,Dry,47.02,kg,Segregated,Yes,17:00,Synthetic demonstration record
+2026-12-20,Campus,Main Library Hub,Wet,87.66,lb,Segregated,Yes,08:30,Synthetic demonstration record
+2026-12-20,Park,Lakeside Park East,Dry,30380.0,g,Not Segregated,Yes,10:30,Synthetic demonstration record
+2026-12-20,Park,Lakeside Park East,Recyclable,35.83,kg,Segregated,Yes,10:30,Synthetic demonstration record
+2026-12-18,Market,Central Farmers Market,Wet,18.5,bucket,Not Segregated,Yes,06:45,Synthetic flaw: unknown unit 'bucket'
+2026-12-15,Campus,Main Library Hub,Dry,64.0,kg,,Yes,09:10,Synthetic flaw: missing segregation status
+2026-12-11,Residential,Greenwood Heights,Dry,-24.5,kg,Segregated,Yes,07:20,Synthetic flaw: negative quantity entry
+not-a-date,Park,Lakeside Park East,Wet,29.0,kg,Not Segregated,No,,Synthetic flaw: unparseable date string
+2026-12-06,Residential,Maple Court,,52.0,kg,Segregated,Yes,07:50,Synthetic flaw: missing waste category
+2026-11-30,Campus,North Engineering Quad,Recyclable,12.0,bag,,Yes,08:40,Synthetic flaw: unknown unit and missing segregation
+2026-11-17,Market,Station Bazaar,Hazardous?,9.4,kg,Not Segregated,No,,Synthetic flaw: unconfigured category
+2026-11-09,Park,Botanical Promenade,Dry,1520.0,kg,Segregated,Yes,10:15,Synthetic flaw: suspect extreme quantity outlier

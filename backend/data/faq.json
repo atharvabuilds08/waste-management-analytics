@@ -1,0 +1,44 @@
+[
+  {
+    "id": "upload_spreadsheet",
+    "question": "How do I upload records from a spreadsheet?",
+    "keywords": ["upload", "csv", "xlsx", "excel", "spreadsheet", "import", "template"],
+    "answer": "Open **Data Hub**, download the blank CSV/XLSX template if needed, and upload your CSV or XLSX file. Before anything is saved, the app previews automatic column mapping and displays row-level validation issues (missing fields, unparseable dates, negative quantities, unknown units or categories). Choose **Append** (add rows to existing data) or **Replace** (overwrite workspace records), then click **Confirm Import**. Every import is recorded in the Import History audit log.",
+    "action": { "label": "Open Data Hub", "view": "data-hub" }
+  },
+  {
+    "id": "segregation_definition",
+    "question": "What does the segregation rate include?",
+    "keywords": ["segregation rate", "segregation include", "what does segregation", "dry", "recyclable", "double counting"],
+    "answer": "The **Segregation Rate** equals the total normalized weight (kg) of valid records marked `Segregated` divided by the total normalized weight (kg) of valid records that have a known segregation status (`Segregated` or `Not Segregated`). Rows with missing/unknown segregation status or invalid quantities are excluded from the rate and shown separately in Data Quality. When **Recyclable within Dry** is enabled, Recyclable rows are rolled up into the Dry stream so weights are never double counted across Dry vs Wet summaries.",
+    "action": { "label": "View Segregation", "view": "segregation" }
+  },
+  {
+    "id": "forecast_explanation",
+    "question": "Why is the forecast unavailable or labeled experimental?",
+    "keywords": ["forecast", "prediction", "experimental", "minimum history", "holdout", "baseline"],
+    "answer": "Forecasting runs a lightweight experimental trend model only when the filtered selection has enough continuous history (at least the configured minimum unique valid days — 28 days by default — and enough data for a chronological holdout window of 7 days). It compares model error (MAE/RMSE) against a simple baseline. If fewer days are available, forecasting is gated off and explains exactly why.",
+    "action": { "label": "Open Forecast", "view": "forecast" }
+  },
+  {
+    "id": "validation_rules",
+    "question": "How are units normalized and errors flagged?",
+    "keywords": ["validation", "unknown unit", "normalize", "conversion", "negative", "invalid", "quality"],
+    "answer": "Each uploaded row keeps its original values alongside normalized kilograms. Supported units are converted using your workspace settings (defaults: kg = 1, g = 0.001, tonne = 1000, lb = 0.45359237). Unknown units, unparseable dates, negative quantities, missing categories, and missing segregation status are **never silently fixed** — they are flagged in Data Quality for review.",
+    "action": { "label": "Open Data Quality", "view": "data-quality" }
+  },
+  {
+    "id": "scope_limits",
+    "question": "What is outside the scope of this dashboard?",
+    "keywords": ["scope", "limit", "route", "iot", "sensor", "regulatory", "compliance"],
+    "answer": "This release is a **decision support** tool. It does not perform automated route optimization, live IoT/sensor ingestion, verified regulatory compliance reporting, or production-grade AI forecasting. Local service standards and human review remain necessary for operational decisions.",
+    "action": { "label": "Read About & Limits", "view": "about" }
+  },
+  {
+    "id": "privacy_export",
+    "question": "How do I export or delete my account data?",
+    "keywords": ["export", "delete", "privacy", "backup", "account", "chat history"],
+    "answer": "Go to **Settings** to download a complete account export (records, settings, import history, and chat history), clear assistant history, change your password, or permanently delete your account and all associated data. Demo mode uses synthetic records and saves no personal data.",
+    "action": { "label": "Open Settings", "view": "settings" }
+  }
+]
